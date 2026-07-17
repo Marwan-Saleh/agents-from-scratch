@@ -1,0 +1,16 @@
+{
+  "dockerfile_lines": [],
+  "graphs": {
+    "langgraph101": "./email_assistant/langgraph_101.py:app",
+    "email_assistant": "./email_assistant/email_assistant.py:email_assistant",
+    "email_assistant_hitl": "./email_assistant/email_assistant_hitl.py:email_assistant",
+    "email_assistant_hitl_memory": "./email_assistant/email_assistant_hitl_memory.py:email_assistant",
+    "email_assistant_hitl_memory_gmail": "./email_assistant/email_assistant_hitl_memory_gmail.py:email_assistant",
+    "cron": "./email_assistant/cron.py:graph"
+  },
+  "python_version": "3.11",
+  "env": ".env",
+  "dependencies": [
+    "."
+  ]
+}

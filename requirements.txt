@@ -1,0 +1,27 @@
+# Core LangChain / LangGraph
+langchain>=1.0.0
+langchain-core>=1.0.0
+langgraph>=1.0.0
+
+# Free-tier LLM providers
+langchain-groq>=0.2.0        # Groq free-tier API
+langchain-ollama>=0.2.0      # Local, fully-free Ollama models
+langchain-community>=0.3.0
+
+# LangSmith tracing + eval + CLI/Studio
+langsmith[pytest]>=0.4.37
+langgraph-cli[inmem]>=0.4.0
+
+# Utilities used across the notebooks/scripts
+python-dotenv
+rich
+pandas
+matplotlib
+pytest
+pytest-xdist
+pydantic
+
+# Only needed if you use the Gmail-integrated deployment module
+google-api-python-client>=2.128.0
+google-auth-oauthlib
+google-auth-httplib2
